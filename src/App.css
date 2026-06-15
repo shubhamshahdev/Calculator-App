@@ -1,0 +1,95 @@
+/* Center everything on the page */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f0f2f5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* The calculator container */
+.calculator {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  width: 320px;
+}
+
+/* The display screen */
+.display {
+  background: #1a1a2e;
+  color: white;
+  font-size: 2.4rem;
+  font-weight: 300;
+  text-align: right;
+  padding: 20px 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  min-height: 76px;
+  overflow: hidden;
+}
+
+/* The grid of buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Individual button */
+.btn {
+  padding: 18px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #f7f8fa;
+  color: #1a1a2e;
+  transition: background 0.15s;
+}
+
+.btn:hover {
+  background: #e8e9ed;
+}
+
+.btn:active {
+  background: #d4d5d9;
+}
+
+/* Operator buttons (+, -, *, /) */
+.btn.operator {
+  background: #e3f0ff;
+  color: #0066cc;
+}
+
+.btn.operator:hover {
+  background: #cce4ff;
+}
+
+/* Equals button */
+.btn.equals {
+  background: #0066cc;
+  color: white;
+}
+
+.btn.equals:hover {
+  background: #0052a3;
+}
+
+/* Clear (C) button */
+.btn.clear {
+  background: #ffe8e8;
+  color: #cc0000;
+}
+
+.btn.clear:hover {
+  background: #ffd4d4;
+}
